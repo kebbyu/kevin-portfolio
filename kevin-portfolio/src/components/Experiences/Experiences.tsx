@@ -48,7 +48,7 @@ export default function Experiences() {
         );
     }
     return (
-        <div className="p-6 bg-stone-100 text-stone-900">
+        <div className="p-6 bg-stone-100 text-stone-900" id="experiences">
             <h2 className="font-md font-bold pb-4">Experiences</h2>
             {timeline(experiences)}
         </div>

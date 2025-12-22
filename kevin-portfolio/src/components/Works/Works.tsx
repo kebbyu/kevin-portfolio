@@ -9,7 +9,7 @@ export default function Works() {
                     <h1 className="card-title">{title}</h1>
                     <p className="">{description}</p>
                     <div className="card-actions justify-end">
-                        <button className="btn btn-primary shadow-none bg-stone-100 border-stone-900 border-2 text-stone-900">View Project</button>
+                        <button className="px-4 py-2 bg-stone-100 text-stone-900 rounded font-bold border-2 border-stone-900">View Project</button>
                     </div>
                 </div>
             </div>

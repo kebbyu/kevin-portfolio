@@ -18,6 +18,9 @@ export default function Navbar() {
               <Link href="#works" className="hover:underline border-r-3 pr-4">
                 Works
               </Link>
+              <Link href="#experiences" className="hover:underline border-r-3 pr-4">
+                Experiences
+              </Link>
               <Link href="#contacts" className="hover:underline">
                 Contact
               </Link>
