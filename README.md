@@ -1,8 +1,8 @@
 # kevin-portfolio
-Hello, this is my personal technical portfolio.
+My personal technical portfolio.
 
 ## Getting Started
-First, run the development server:
+Running the development server:
 
 ```bash
 npm run dev
