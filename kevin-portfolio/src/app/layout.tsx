@@ -1,21 +1,19 @@
 import type { Metadata } from "next";
-import { Geist, Geist_Mono, Comic_Relief } from "next/font/google";
+import { Comic_Relief } from "next/font/google";
 import "./globals.css";
-
-const geistSans = Geist({
-  variable: "--font-geist-sans",
-  subsets: ["latin"],
-});
-
-const geistMono = Geist_Mono({
-  variable: "--font-geist-mono",
-  subsets: ["latin"],
-});
+import localFont from 'next/font/local';
 
 const comicRelief = Comic_Relief({
   weight: "400",
   variable: "--font-comic-relief",
   subsets: ["latin"],
+  display: 'swap',
+  adjustFontFallback: false
+});
+
+const oldRoblox = localFont({
+  src: '../../public/fonts/OldRobloxFont.ttf',
+  variable: '--font-old-roblox',
 });
 
 export const metadata: Metadata = {
@@ -30,9 +28,7 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="en" className={comicRelief.className}>
-      <body
-        className={`${geistSans.variable} ${geistMono.variable} ${comicRelief.variable} antialiased`}
-      >
+      <body>
         {children}
       </body>
     </html>

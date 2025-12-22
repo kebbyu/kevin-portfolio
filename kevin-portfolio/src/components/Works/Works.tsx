@@ -1,19 +1,26 @@
 export default function Works() {
-    return (
-        <div className="p-4 bg-stone-900 text-stone-100">
-            <h2 className="font-md py-6">Featured Projects</h2>
-            <div className="card card-side bg-stone-100 text-stone-900 p-4 m-5 shadow-sm">
-                <figure>
-                    <img src="/project1.png" alt="Solaces Image" />
-                </figure>
+    const WorkCard = (title: string, description: string, imageUrl: string) => {
+        return (
+             <div className="card card-side bg-stone-100 text-stone-900 p-4 m-5 shadow-sm">
+                {/* <figure>
+                    <img src={imageUrl} alt={title} />
+                </figure> */}
                 <div className="card-body text-sm">
-                    <h1 className="card-title">Solaces</h1>
-                    <p className="">A music sharing media platform where users can discover, share, and connect through their favorite tunes.</p>
+                    <h1 className="card-title">{title}</h1>
+                    <p className="">{description}</p>
                     <div className="card-actions justify-end">
-                        <button className="btn btn-primary bg-stone-700 border-stone-100">View Project</button>
+                        <button className="btn btn-primary shadow-none bg-stone-100 border-stone-900 border-2 text-stone-900">View Project</button>
                     </div>
                 </div>
             </div>
+        );
+    }
+
+    return (
+        <div id="works" className="p-6 bg-orange-300 text-stone-100 border-3 border-dashed border-stone-400">
+            <h2 className="text-lg font-extrabold">Featured Projects</h2>
+            {WorkCard("Solaces", "A music media platform where users can discover, share, and connect through their favorite tunes.", "/project1.png")}
+            {WorkCard("HoloMusic", "A backend web scraping + data management service to archive official Hololive musics.", "/project2.png")}
         </div>
     );
 }

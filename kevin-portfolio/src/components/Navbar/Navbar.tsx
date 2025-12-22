@@ -1,19 +1,28 @@
 import Link from "next/link";
+import { robloxFont } from "@/src/app/fonts";
 
 export default function Navbar() {
   return ( 
-    <div className="container px-4 py-6 flex justify-center text-lg text-stone-100 font-bold border-2 border-stone-950 bg-sky-200">
-      <nav className="flex gap-4">
-            <Link href="" className="hover:underline border-r-2 pr-4">
-              Home
-            </Link>
-            <Link href="#works" className="hover:underline border-r-2 pr-4">
-              Works
-            </Link>
-            <Link href="#contacts" className="hover:underline">
-              Contact
-            </Link>
-      </nav>
+    <div id="navbar" className="container">
+      <Link href="#home" className="bg-[url('/images/header.jpg')] h-30 w-full border-t-3 border-r-3 border-l-3 border-dashed border-stone-400 flex items-center justify-center">
+        <div className={`${robloxFont.className} bg-linear-to-tl from-white to-orange-300 bg-clip-text text-8xl font-extrabold text-transparent drop-shadow-[0_2px_2px_rgba(0,0,0,0.8)]`}>Kevin Hin</div>
+      </Link>
+      <div className="container py-2 px-4 text-lg text-stone-100 font-bold border-3 border-dashed border-stone-400 bg-orange-300">
+        <nav className="flex gap-4 justify-center">
+              <Link href="#home" className="hover:underline border-r-3 pr-4">
+                My PORTFOLIO
+              </Link>
+              <Link href="#skills" className="hover:underline border-r-3 pr-4">
+                Tech Stack
+              </Link>
+              <Link href="#works" className="hover:underline border-r-3 pr-4">
+                Works
+              </Link>
+              <Link href="#contacts" className="hover:underline">
+                Contact
+              </Link>
+        </nav>
+      </div>
     </div>
   );
 }
