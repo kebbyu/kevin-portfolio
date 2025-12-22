@@ -2,7 +2,7 @@ export default function Skills() {
     return (
         <div className="p-6 bg-stone-100 text-stone-900">
             <h2 className="font-md font-bold">Tech Stack</h2>
-            <h3 className="pb-4">What can I do for you?</h3>
+            <h3 className="text-orange-300 pb-4 pl-4">What can I do for you?</h3>
             <div className="pb-4">Languages</div>
                 <div className="flex justify gap-4 pl-4 brightness-0">
                     <img src="/svg/javascript.svg" className="w-10 h-10"/>
