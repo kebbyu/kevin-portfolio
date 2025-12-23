@@ -12,17 +12,17 @@ export default function Navbar() {
               <Link href="#home" className="hover:underline border-r-3 pr-4">
                 My PORTFOLIO
               </Link>
-              <Link href="#skills" className="hover:underline border-r-3 pr-4">
+              <Link href="#techStack" className="hover:underline border-r-3 pr-4">
                 Tech Stack
               </Link>
-              <Link href="#works" className="hover:underline border-r-3 pr-4">
-                Works
+              <Link href="#projects" className="hover:underline border-r-3 pr-4">
+                Projects
               </Link>
               <Link href="#experiences" className="hover:underline border-r-3 pr-4">
                 Experiences
               </Link>
               <Link href="#contacts" className="hover:underline">
-                Contact
+                Contacts
               </Link>
         </nav>
       </div>

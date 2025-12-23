@@ -1,16 +1,16 @@
 'use client';
-import Works from "@/src/components/Works/Works";
+import Projects from "@/src/components/Projects/Projects";
 import AboutMe from "@/src/components/AboutMe/AboutMe";
-import Skills from "@/src/components/Skills/Skills";
+import TechStack from "@/src/components/TechStack/TechStack";
 import Experiences from "@/src/components/Experiences/Experiences";
 import Contact from "@/src/components/Contact/Contact";
 
 export default function Home() {
   return (
-    <div className="">
+    <div id="home">
         <AboutMe />
-        <Skills />
-        <Works />
+        <TechStack />
+        <Projects />
         <Experiences />
         <Contact />
     </div>

@@ -1,4 +1,4 @@
-export default function Works() {
+export default function Projects() {
     const WorkCard = (title: string, description: string, imageUrl: string) => {
         return (
              <div className="card card-side bg-stone-100 text-stone-900 p-4 m-5 shadow-sm">
@@ -17,7 +17,7 @@ export default function Works() {
     }
 
     return (
-        <div id="works" className="p-6 bg-orange-300 text-stone-100 border-3 border-dashed border-stone-400">
+        <div id="projects" className="p-6 bg-orange-300 text-stone-100 border-3 border-dashed border-stone-400">
             <h2 className="text-lg font-extrabold">Featured Projects</h2>
             {WorkCard("Solaces", "A music media platform where users can discover, share, and connect through their favorite tunes.", "/project1.png")}
             {WorkCard("HoloMusic", "A backend web scraping + data management service to archive official Hololive musics.", "/project2.png")}

@@ -27,7 +27,7 @@ export default function Experiences() {
         return(
             <ul className="timeline timeline-snap-icon max-md:timeline-compact timeline-vertical">
             {experiences.map((experience, index) => (
-                <li>
+                <li key={index}>
                     {index > 0 ? <hr /> : null}
                     <div className="timeline-middle">
                     <svg
@@ -38,7 +38,7 @@ export default function Experiences() {
                     </svg>
                     </div>
                     <div className={`${index % 2 === 0 ? "timeline-start md:text-end" : "timeline-end md:mb-10"}`}>
-                        <time className="font-mono text-orange-300">{experience?.time}</time>
+                        <time className="font-mono text-blue-400">{experience?.time}</time>
                         <div className="text-lg">{experience?.title}</div>
                     </div>
                     {index < experiences.length - 1 ? <hr /> : null}

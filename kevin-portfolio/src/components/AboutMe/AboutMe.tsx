@@ -13,7 +13,7 @@ export default function AboutMe() {
         </div>
         <p className="pb-4">I am a fullstack developer specialized in building web applications.</p>
         <p className="pb-4">I have supported and built scalable products in the tech insurance industry such as web claim submission and management system, and template-based centralized data allocation service for Email and SMS notifications.</p>
-        <p className="pb-4">I enjoy honing my current tech stack, discovering new technologies, and building applications in relation to my hobbies.</p>
+        <p className="pb-4">Most importantly; I enjoy honing my current tech stack, discovering new technologies, and building applications in relation to my hobbies.</p>
         <p className="pb-4">Feel free to reach out! I am open for opportunities to collaborate and contribute to meaningful projects.</p>
         <p className="pb-4">My portfolio is powered by Next.js, TypeScript, DaisyUI, and Tailwind.</p>
         <div className="flex justify gap-4">
