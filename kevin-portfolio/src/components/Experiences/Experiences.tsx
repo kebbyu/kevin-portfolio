@@ -3,23 +3,23 @@ export default function Experiences() {
         {
             title: "Software Engineer II at Asurion",
             time: "2023 - 2024",
-            description: ""
+            description: "Led client launches and supported development for data allocation system, a centralized template-based service for Email and SMS notifications. Collaborated with cross-functional teams to gather requirements, design templates, and implement features to meet client's needs and ease of use across various teams."
         }, {
             title: "Software Engineer I at Asurion",
             time: "2022 - 2023",
-            description: ""
+            description: "Built and maintained web claim submission and management system used by clients and internal agents."
         }, {
             title: "Quality Assurance Intern at Asurion",
             time: "Summer 2022",
-            description: ""
+            description: "Similar to previous internship, I developed and maintained automated end-to-end testing framework using Puppeteer. Maintained test documentation and regression suites to support continuous integration and delivery."
         }, {
             title: "Quality Assurance Intern at Asurion",
             time: "Summer 2021",
-            description: ""
+            description: "Developed and maintained automated end-to-end testing framework using Selenium and Cucumber. Maintained test documentation and regression suites to support continuous integration and delivery."
         }
     ];
 
-    function timeline(experiences: Array<{ 
+    function generateTimeline(experiences: Array<{ 
         title: string; 
         time: string; 
         description: string
@@ -29,7 +29,7 @@ export default function Experiences() {
             {experiences.map((experience, index) => (
                 <li key={index}>
                     {index > 0 ? <hr /> : null}
-                    <div className="timeline-middle">
+                    <div className="timeline-middle fill-orange-300">
                     <svg
                         xmlns="http://www.w3.org/2000/svg"
                         className="h-5 w-5"
@@ -39,7 +39,8 @@ export default function Experiences() {
                     </div>
                     <div className={`${index % 2 === 0 ? "timeline-start md:text-end" : "timeline-end md:mb-10"}`}>
                         <time className="font-mono text-blue-400">{experience?.time}</time>
-                        <div className="text-lg">{experience?.title}</div>
+                        <div className="font-bold">{experience?.title}</div>
+                        <div className="pt-2">{experience?.description}</div>
                     </div>
                     {index < experiences.length - 1 ? <hr /> : null}
                 </li>
@@ -49,8 +50,8 @@ export default function Experiences() {
     }
     return (
         <div className="p-6 bg-stone-100 text-stone-900" id="experiences">
-            <h2 className="font-md font-bold pb-4">Experiences</h2>
-            {timeline(experiences)}
+            <h2 className="text-lg font-bold pb-4">Experiences</h2>
+            {generateTimeline(experiences)}
         </div>
     );
 }

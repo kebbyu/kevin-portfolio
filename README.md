@@ -1,4 +1,4 @@
-# kevin-portfolio
+# Kevin Hin's Portfolio
 My personal technical portfolio.
 
 ## Getting Started
