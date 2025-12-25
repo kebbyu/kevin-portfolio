@@ -1,18 +1,25 @@
-'use client';
 import Projects from "@/src/components/Projects/Projects";
 import AboutMe from "@/src/components/AboutMe/AboutMe";
 import TechStack from "@/src/components/TechStack/TechStack";
 import Experiences from "@/src/components/Experiences/Experiences";
-import Contact from "@/src/components/Contact/Contact";
+import Contacts from "@/src/components/Contacts/Contacts";
+import {
+  email,
+  linkedinURL,
+  aboutMe,
+  techStacks,
+  projects,
+  experiences,
+} from "@/src/utils/consts";
 
 export default function Home() {
   return (
     <div id="home">
-        <AboutMe />
-        <TechStack />
-        <Projects />
-        <Experiences />
-        <Contact />
+      <AboutMe aboutMe={aboutMe} />
+      <TechStack techStacks={techStacks} />
+      <Projects projects={projects} />
+      <Experiences experiences={experiences} />
+      <Contacts email={email} linkedin={linkedinURL} />
     </div>
   );
 }
