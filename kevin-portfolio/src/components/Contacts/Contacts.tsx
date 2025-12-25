@@ -8,7 +8,7 @@ export default function Contacts(props: { email: string; linkedin: string }) {
           {props.email}
         </a>{" "}
         or message me on{" "}
-        <a href={props.linkedin} className="underline">
+        <a href={props.linkedin} target="_blank" className="underline">
           LinkedIn
         </a>
         !
