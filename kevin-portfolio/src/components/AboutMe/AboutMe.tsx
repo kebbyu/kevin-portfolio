@@ -16,7 +16,7 @@ export default function AboutMe(props: {
     props.aboutMe;
 
   return (
-    <div className="bg-stone-100 text-stone-900 flex justify-between items-center p-6 gap-4">
+    <div className="bg-stone-100 text-stone-900 flex justify-between items-center p-6 gap-4 border-b-2 border-dashed border-stone-400">
       <div>
         <div className="text-2xl font-bold pb-4">
           <h2>{name}</h2>

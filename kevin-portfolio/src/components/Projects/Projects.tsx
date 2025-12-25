@@ -37,12 +37,14 @@ export default function Projects(props: {
   };
 
   return (
-    <div
-      id="projects"
-      className="p-6 bg-orange-300 text-stone-100 border-3 border-dashed border-stone-400"
-    >
-      <h2 className="text-lg font-extrabold">Featured Projects</h2>
-      {generateWorkCards()}
+    <div className="p-12 bg-stone-100 border-b-2 border-dashed border-stone-400">
+      <div
+        id="projects"
+        className="p-6 bg-orange-300 text-stone-100 border-3 border-dashed border-stone-400"
+      >
+        <h2 className="text-lg font-extrabold">Featured Projects</h2>
+        {generateWorkCards()}
+      </div>
     </div>
   );
 }
