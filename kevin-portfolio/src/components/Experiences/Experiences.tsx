@@ -26,9 +26,7 @@ export default function Experiences(props: {
             </div>
             <div
               className={`${
-                index % 2 === 0
-                  ? "timeline-start md:text-end"
-                  : "timeline-end"
+                index % 2 === 0 ? "timeline-start md:text-end" : "timeline-end"
               }`}
             >
               <time className="font-mono text-blue-400">
@@ -44,7 +42,10 @@ export default function Experiences(props: {
     );
   }
   return (
-    <div className="p-6 bg-stone-100 text-stone-900 border-b-2 border-dashed border-stone-400" id="experiences">
+    <div
+      className="p-6 bg-stone-100 text-stone-900 border-b-2 border-dashed border-stone-400"
+      id="experiences"
+    >
       <h2 className="text-lg font-bold pb-4">Experiences</h2>
       {generateTimeline(experiences)}
     </div>

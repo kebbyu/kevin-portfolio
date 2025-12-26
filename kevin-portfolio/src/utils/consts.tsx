@@ -78,7 +78,6 @@ export const techStacks = [
       { name: "DynamoDB", path: "/svg/dynamodb.svg" },
       { name: "Lambda", path: "/svg/awslambda.svg" },
       { name: "S3", path: "/svg/awss3.svg" },
-      { name: "API Gateway", path: "/svg/awsapigateway.svg" },
     ],
   },
   {
@@ -98,7 +97,7 @@ export const experiences = [
     title: "Software Engineer II at Asurion",
     time: "2023 - 2024",
     description:
-      "Led client launches and supported development for data allocation system, a centralized template-based service for Email and SMS notifications. Collaborated with cross-functional teams to gather requirements, design templates, and implement features to meet client's needs and ease of use across various teams.",
+      "Led client launches and supported development for data allocation system, a centralized template-based service for Email and SMS notifications used by cross-functional teams enabling ease of notification setup and reducing boilerplate.",
   },
   {
     title: "Software Engineer I at Asurion",
