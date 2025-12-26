@@ -5,7 +5,7 @@ export default function Navbar() {
   return (
     <div id="navbar" className="container">
       <Link
-        href="#home"
+        href="#main"
         className="bg-[url('/images/header.jpg')] h-30 w-full border-t-3 border-r-3 border-l-3 border-dashed border-stone-400 flex items-center justify-center"
       >
         <div
@@ -16,7 +16,7 @@ export default function Navbar() {
       </Link>
       <div className="container py-2 px-4 text-lg text-stone-100 font-bold border-3 border-dashed border-stone-400 bg-orange-300">
         <nav className="flex gap-4 justify-center">
-          <Link href="#home" className="hover:underline border-r-3 pr-4">
+          <Link href="#main" className="hover:underline border-r-3 pr-4">
             My PORTFOLIO
           </Link>
           <Link href="#experiences" className="hover:underline border-r-3 pr-4">
