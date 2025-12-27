@@ -68,6 +68,7 @@ export const techStacks = [
     icons: [
       { name: "Playwright", path: "/svg/playwright.svg" },
       { name: "Puppeteer", path: "/svg/puppeteer.svg" },
+      { name: "Selenium", path: "/svg/selenium.svg" },
       { name: "Cucumber", path: "/svg/cucumber.svg" },
     ],
   },

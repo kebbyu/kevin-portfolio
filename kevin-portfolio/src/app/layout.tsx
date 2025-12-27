@@ -8,7 +8,7 @@ const comicRelief = Comic_Relief({
 });
 
 export const metadata: Metadata = {
-  title: "KHin Portfolio",
+  title: "KH Portfolio",
   description: "Kevin Hin's Portfolio Website",
 };
 
