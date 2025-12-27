@@ -18,7 +18,7 @@ export default function Home() {
       <AboutMe aboutMe={aboutMe} />
       <Experiences experiences={experiences} />
       <TechStack techStacks={techStacks} />
-      <Projects projects={projects} />
+      {/* <Projects projects={projects} /> */}
       <Contacts email={email} linkedin={linkedinURL} />
     </div>
   );

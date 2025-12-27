@@ -8,9 +8,9 @@ export const projects = [
   {
     title: "Solaces",
     description:
-      "A music media platform where users can discover, share, and connect through their favorite tunes.",
+      "A music media platform where users can browse, discover, and share japanese indie and visual novel music.",
     imageUrl: "/project1.png",
-    url: "https://github.com/kebbyu/mb-backend",
+    url: "https://github.com/kebbyu/solaces-rest-gql",
   },
   {
     title: "HoloMusic",

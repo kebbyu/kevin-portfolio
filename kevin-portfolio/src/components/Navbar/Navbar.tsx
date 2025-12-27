@@ -25,9 +25,9 @@ export default function Navbar() {
           <Link href="#techStack" className="hover:underline border-r-3 pr-4">
             Tech Stack
           </Link>
-          <Link href="#projects" className="hover:underline border-r-3 pr-4">
+          {/* <Link href="#projects" className="hover:underline border-r-3 pr-4">
             Projects
-          </Link>
+          </Link> */}
           <Link href="#contacts" className="hover:underline">
             Contacts
           </Link>
