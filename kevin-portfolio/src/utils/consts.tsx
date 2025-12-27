@@ -107,13 +107,13 @@ export const experiences = [
       "Built and maintained web claim submission and management system used by clients and internal agents.",
   },
   {
-    title: "Quality Assurance Intern at Asurion",
+    title: "Quality Assurance Engineer Intern at Asurion",
     time: "Summer 2022",
     description:
       "Similar to previous internship, I developed and maintained automated end-to-end testing using Puppeteer. Maintained test documentation and regression suites to support continuous integration and delivery.",
   },
   {
-    title: "Quality Assurance Intern at Asurion",
+    title: "Quality Assurance Engineer Intern at Asurion",
     time: "Summer 2021",
     description:
       "Developed and maintained automated end-to-end testing using Selenium and Cucumber. Maintained test documentation and regression suites to support continuous integration and delivery.",
