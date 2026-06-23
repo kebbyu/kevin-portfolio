@@ -1,16 +1,23 @@
-pipeline {
+node {
   agent any
-
+  tools {nodejs "kevin-portfolio"}
   stages {
-    stage('Build') {
+    stage("Build") {
       steps {
-        echo 'Building...'
+        nodejs ("kevin-portfolio") {
+          sh 'echo "Building..."'
+          sh 'npm install'
+        }
       }
     }
-    stage('Test') {
+    stage("Run") {
       steps {
-        echo 'Testing...'
+        nodejs ("kevin-portfolio") {
+          sh 'echo "Running..."'
+          sh 'npm run dev'
+        }
       }
+      sh 'echo "App started successfully"'
     }
   }
 }
