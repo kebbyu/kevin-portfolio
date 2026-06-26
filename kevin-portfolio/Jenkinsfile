@@ -1,23 +1,33 @@
 node {
   agent any
+
+  environment {
+    VERCEL_HOOK_URL = credentials('vercel-hook')
+  }
+
   tools {nodejs "kevin-portfolio"}
   stages {
-    stage("Build") {
+    stage("Install") {
       steps {
         nodejs ("kevin-portfolio") {
-          sh 'echo "Building..."'
+          sh 'echo "Installing dependencies..."'
           sh 'npm install'
         }
       }
     }
-    stage("Run") {
+    stage("Build") {
       steps {
         nodejs ("kevin-portfolio") {
-          sh 'echo "Running..."'
-          sh 'npm run dev'
+          sh 'echo "Building..."'
+          sh 'npm run build'
         }
       }
       sh 'echo "App started successfully"'
+    }
+    stage("Deploy") {
+      steps {
+        sh 'curl -X POST $VERCEL_HOOK_URL'
+      }
     }
   }
 }
