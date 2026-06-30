@@ -7,11 +7,6 @@ pipeline {
 
   tools {nodejs 'kevin-portfolio'}
   stages {
-    stage('Checkout SCM') {
-      steps {
-        git url: "https://github.com/kebbyu/kevin-portfolio.git" , branch: "main"
-      }
-    }
     stage('Install') {
       steps {
         nodejs ('kevin-portfolio') {
