@@ -1,10 +1,6 @@
 pipeline {
   agent any
 
-  environment {
-    VERCEL_HOOK_URL = credentials('vercel-hook')
-  }
-
   tools {nodejs 'kevin-portfolio'}
   stages {
     stage('Install') {
