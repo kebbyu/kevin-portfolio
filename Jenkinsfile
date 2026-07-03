@@ -7,7 +7,7 @@ pipeline {
       steps {
         nodejs ('kevin-portfolio') {
           sh 'echo Installing dependencies...'
-          sh 'apt-get update && sudo apt-get install -y libatomic1'
+          sh 'sudo apt-get update && sudo apt-get install -y libatomic1'
           sh 'npm install'
         }
       }
