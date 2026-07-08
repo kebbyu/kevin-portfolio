@@ -19,5 +19,14 @@ pipeline {
         }
       }
     }
+
+    stage('Build Container Image') {
+      steps {
+        nodejs ('kevin-portfolio') {
+          sh 'echo Packaging image...'
+          sh 'docker build -t kevin-portfolio'
+        }
+      }
+    }
   }
 }
