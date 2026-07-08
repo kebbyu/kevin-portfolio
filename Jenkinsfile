@@ -3,6 +3,11 @@ pipeline {
 
   tools {nodejs 'kevin-portfolio'}
   stages {
+    stage('Checkout') {
+      steps {
+        checkout scm
+      }
+    }
     stage('Install') {
       steps {
         nodejs ('kevin-portfolio') {
