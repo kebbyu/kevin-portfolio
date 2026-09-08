@@ -18,7 +18,7 @@ export default function AboutMe(props: {
   return (
     <div className="bg-stone-100 text-stone-900 flex justify-between items-center p-6 gap-4 border-b-2 border-dashed border-stone-400">
       <div>
-        <div className="text-2xl font-bold pb-4">
+        <div className="text-2xl font-bold pb-4" data-testid="name-role">
           <h2>{name}</h2>
           <h2>{role}</h2>
         </div>
@@ -31,6 +31,7 @@ export default function AboutMe(props: {
           <button
             className="px-4 py-2 bg-stone-100 text-stone-900 rounded font-bold border-2 border-stone-900"
             onClick={() => openURLInNewTab(resumeURL)}
+            data-testid="resume-button"
           >
             Resume
           </button>
