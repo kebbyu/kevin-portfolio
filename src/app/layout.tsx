@@ -1,4 +1,4 @@
-import type { Metadata } from "next";
+import { Metadata } from "next";
 import { Comic_Relief } from "next/font/google";
 import "./globals.css";
 
