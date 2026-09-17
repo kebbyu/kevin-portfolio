@@ -1,4 +1,4 @@
-FROM node:22-alpine
+FROM node:24
 WORKDIR /app
 
 COPY package.json ./
@@ -8,7 +8,4 @@ COPY . .
 
 RUN npm run build
 
-EXPOSE 443
-
-# Prod 
 CMD [ "npm", "run", "start" ]
