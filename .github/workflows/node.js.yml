@@ -41,5 +41,6 @@ jobs:
       uses: docker/build-push-action@v7
       with:
         context: .
+        platforms: linux/amd64,linux/arm64
         push: true
-        tags: kebbyu/kevins_portfolio:v1.0
+        tags: kebbyu/kevins_portfolio:v1.1
