@@ -8,16 +8,16 @@ export const projects = [
   {
     title: "Solaces",
     description:
-      "A music media platform where users can browse, discover, and share japanese indie and visual novel music.",
+      "Non-production skeleton for a social media back-ends handling simple CRUD operations for Users, Posts, and Connections with barebone security setup for login and logout.",
     imageUrl: "/project1.png",
-    url: "https://github.com/kebbyu/solaces-rest-gql",
+    url: "https://github.com/kebbyu/solaces",
   },
   {
-    title: "HoloMusic",
+    title: "Portfolio",
     description:
-      "A backend web scraping + data management service to archive official Hololive musics.",
+      "My portfolio's codebase.",
     imageUrl: "/project2.png",
-    url: "https://github.com/pkim31/holodb/tree/simple",
+    url: "https://github.com/kebbyu/kevin-portfolio",
   },
 ];
 
@@ -53,6 +53,7 @@ export const techStacks = [
       { name: "Next.js", path: "/svg/nextdotjs.svg" },
       { name: "Node.js", path: "/svg/nodedotjs.svg" },
       { name: "Spring Boot", path: "/svg/springboot.svg" },
+      { name: "Spring Security", path: "/svg/springsecurity.svg" },
     ],
   },
   {
@@ -88,7 +89,9 @@ export const techStacks = [
       { name: "Postman", path: "/svg/postman.svg" },
       { name: "Elasticsearch", path: "/svg/elasticsearch.svg" },
       { name: "Docker", path: "/svg/docker.svg" },
+      { name: "Github Actions", path: "/svg/actions.svg" },
       { name: "VS Code", path: "/svg/vscode.svg" },
+      { name: "Intellij", path: "/svg/intellijidea.svg" },
     ],
   },
 ];
@@ -119,3 +122,26 @@ export const experiences = [
       "Developed and maintained automated end-to-end testing using Selenium and Cucumber. Maintained test documentation and regression suites to support continuous integration and delivery.",
   },
 ];
+
+export const projectStacks = [
+  {
+    name: "Solaces",
+    icons: [
+      { name: "Java", path: "/svg/java.svg" },
+      { name: "Spring Boot", path: "/svg/springboot.svg" },
+      { name: "Spring Security", path: "/svg/springsecurity.svg" },
+      { name: "MySQL", path: "/svg/mysql.svg" },
+      { name: "Postman", path: "/svg/postman.svg" },
+      { name: "Intellij", path: "/svg/intellijidea.svg" },
+    ],
+  },
+  {
+    name: "Portfolio",
+    icons: [
+      { name: "Typescript", path: "/svg/typescript.svg" },
+      { name: "Docker", path: "/svg/docker.svg" },
+      { name: "Github Actions", path: "/svg/actions.svg" },
+      { name: "VS Code", path: "/svg/vscode.svg" },
+    ],
+  },
+]
