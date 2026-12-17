@@ -10,6 +10,7 @@ import {
   techStacks,
   projects,
   experiences,
+  projectStacks
 } from "@/src/utils/consts";
 
 export default function Home() {
@@ -18,7 +19,7 @@ export default function Home() {
       <AboutMe aboutMe={aboutMe} />
       <Experiences experiences={experiences} />
       <TechStack techStacks={techStacks} />
-      {/* <Projects projects={projects} /> */}
+      <Projects projects={projects} projectStacks={projectStacks} />
       <Contacts email={email} linkedin={linkedinURL} />
     </div>
   );

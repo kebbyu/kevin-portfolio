@@ -1,5 +1,6 @@
 "use client";
 import { openURLInNewTab } from "../../utils/openURLInNewTab";
+import TechIcon from "../ui/TechIcon";
 
 export default function Projects(props: {
   projects: Array<{
@@ -8,22 +9,42 @@ export default function Projects(props: {
     imageUrl: string;
     url: string;
   }>;
-}) {
-  const projects = props.projects;
 
-  const generateWorkCards = () => {
+  projectStacks: Array<{
+    name: string;
+    icons: Array<{
+      name: string;
+      path: string;
+    }>;
+  }>;
+}) {
+
+  const projects = props.projects;
+  const projectStacks = props.projectStacks;
+
+  const generateProjectCards = () => {
     return projects.map((project) => (
       <div
         key={project.title}
-        className="card card-side bg-stone-100 text-stone-900 p-4 m-5 shadow-sm"
+        className="bg-stone-100 text-stone-900 m-5 rounded-none border-2 border-dashed border-stone-400"
       >
-        {/* <figure>
-                        <img src={project.imageUrl} alt={project.title} />
-                    </figure> */}
         <div className="card-body text-sm">
           <h1 className="card-title">{project.title}</h1>
           <p className="">{project.description}</p>
-          <div className="card-actions justify-end">
+          <div className="card-actions justify-between items-center">
+            <div className="py-2">
+              {
+                <div key={projectStacks.find((projectStack) => (projectStack.name === project.title))?.name}>
+                  <div className="flex justify gap-6 pr-4">
+                    {projectStacks.find((projectStack) => (projectStack.name === project.title))?.icons.map((icon, index) => (
+                      <div key={index}>
+                        <TechIcon name={icon.name} path={icon.path} type={"project"}/>
+                      </div>
+                    ))}
+                  </div>
+                </div>
+              }
+            </div>
             <button
               className="px-4 py-2 bg-stone-100 text-stone-900 rounded font-bold border-2 border-stone-900"
               onClick={() => openURLInNewTab(project.url || "")}
@@ -37,14 +58,9 @@ export default function Projects(props: {
   };
 
   return (
-    <div className="p-12 bg-stone-100 border-b-2 border-dashed border-stone-400">
-      <div
-        id="projects"
-        className="p-6 bg-orange-300 text-stone-100 border-3 border-dashed border-stone-400"
-      >
-        <h2 className="text-lg font-extrabold">Featured Projects</h2>
-        {generateWorkCards()}
-      </div>
+    <div className="p-6 bg-stone-100 text-stone-900 border-b-2 border-dashed border-stone-400" id="projects">
+      <h2 className="text-lg font-bold pb-4">Projects</h2>
+        {generateProjectCards()}
     </div>
   );
 }
