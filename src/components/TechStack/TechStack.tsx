@@ -15,7 +15,7 @@ export default function TechStack(props: {
     return techStacks.map((techStack) => (
       <div key={techStack.name}>
         <div className="py-4">{techStack.name}</div>
-        <div className="flex justify gap-12 pl-4">
+        <div className="flex flex-wrap justify gap-12 pl-4">
           {techStack.icons.map((icon, index) => (
             <div key={index}>
               <TechIcon name={icon.name} path={icon.path} type={"tech"}/>
