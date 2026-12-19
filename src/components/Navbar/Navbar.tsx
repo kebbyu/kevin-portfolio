@@ -9,13 +9,13 @@ export default function Navbar() {
         className="bg-[url('/images/header.jpg')] h-30 w-full border-t-3 border-r-3 border-l-3 border-dashed border-stone-400 flex items-center justify-center"
       >
         <div
-          className={`${robloxFont.className} bg-linear-to-tl from-white to-orange-300 bg-clip-text text-8xl font-extrabold text-transparent drop-shadow-[0_2px_2px_rgba(0,0,0,0.8)]`}
+          className={`${robloxFont.className} bg-linear-to-tl from-white to-orange-300 bg-clip-text lg:text-8xl text-6xl font-extrabold text-transparent drop-shadow-[0_2px_2px_rgba(0,0,0,0.8)]`}
         >
           Kevin Hin
         </div>
       </Link>
       <div className="container py-2 px-4 text-lg text-stone-100 font-bold border-3 border-dashed border-stone-400 bg-orange-300">
-        <nav className="flex gap-4 justify-center">
+        <nav className="flex flex-wrap gap-4 justify-center">
           <Link href="#main" className="hover:underline border-r-3 pr-4">
             My PORTFOLIO
           </Link>

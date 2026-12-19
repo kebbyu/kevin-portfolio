@@ -51,7 +51,7 @@ export default function AboutMe(props: {
       </div>
       <img
         src={profilePicture}
-        className="max-w-xs border-3 border-dashed border-orange-300"
+        className="overflow-hidden max-w-xs border-3 border-dashed border-orange-300"
       />
     </div>
   );

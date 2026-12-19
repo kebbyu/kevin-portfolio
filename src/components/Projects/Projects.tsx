@@ -35,7 +35,7 @@ export default function Projects(props: {
             <div className="py-2">
               {
                 <div key={projectStacks.find((projectStack) => (projectStack.name === project.title))?.name}>
-                  <div className="flex justify gap-6 pr-4">
+                  <div className="flex flex-wrap justify gap-6 pr-4">
                     {projectStacks.find((projectStack) => (projectStack.name === project.title))?.icons.map((icon, index) => (
                       <div key={index}>
                         <TechIcon name={icon.name} path={icon.path} type={"project"}/>
